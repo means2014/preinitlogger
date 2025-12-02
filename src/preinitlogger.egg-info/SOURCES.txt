@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/preinitlogger/__init__.py
+src/preinitlogger/config.py
+src/preinitlogger.egg-info/PKG-INFO
+src/preinitlogger.egg-info/SOURCES.txt
+src/preinitlogger.egg-info/dependency_links.txt
+src/preinitlogger.egg-info/top_level.txt
